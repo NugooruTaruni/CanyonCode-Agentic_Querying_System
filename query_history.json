@@ -1,0 +1,111 @@
+[
+  {
+    "query": "What is the decoder output format?",
+    "response": "Decoder output format: NV12",
+    "timestamp": "2025-09-22T02:38:41.076076"
+  },
+  {
+    "query": "What cameras in Pacific area have best clarity?",
+    "response": "Camera IDs capturing the Pacific area with high clarity (\u22651920x1080): FD-Z0EMRV, FD-VSYEEF, FD-48CLOR, FD-8UQBW6, FD-5M08H6, FD-IFQYG1, FD-XZMKG6, FD-LZNLEV, FD-8D150S, FD-PC7G3J, FD-6WRRMR, FD-CDARQ1, FD-D4THTJ, FD-RDPA4X, FD-UJQ7IR, FD-R4V2YF, FD-0AZUP7, FD-BKM03C",
+    "timestamp": "2025-09-22T02:37:30.053597"
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "both",
+    "timestamp": "2025-09-22T02:34:39.005471",
+    "response_summary": "To determine the camera feeds capturing the Pacific (PAC) theater with the best clarity, we need to "
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "both",
+    "timestamp": "2025-09-22T01:43:17.348276",
+    "response_summary": "To determine which camera feeds are capturing the Pacific (PAC) theater with the best clarity, we ne"
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "both",
+    "timestamp": "2025-09-22T01:39:52.876211",
+    "response_summary": "To find the camera feeds with the best clarity capturing the Pacific (PAC) theater, we'll look for f"
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "google",
+    "timestamp": "2025-09-22T01:27:07.239763",
+    "response_summary": "The camera IDs capturing the Pacific area (PAC) with the best clarity (highest resolution) are:\n\n* *"
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "google",
+    "timestamp": "2025-09-22T01:20:46.206604",
+    "response_summary": "The camera IDs capturing the Pacific area (PAC) with the best clarity are determined by resolution. "
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "both",
+    "timestamp": "2025-09-22T01:13:39.765301",
+    "response_summary": "To determine the camera feeds capturing the Pacific (PAC) theater with the best clarity, we need to "
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "google",
+    "timestamp": "2025-09-22T01:02:27.431523",
+    "response_summary": "The camera IDs capturing the Pacific area (PAC) with the best clarity are determined by the highest "
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "both",
+    "timestamp": "2025-09-22T00:59:12.972875",
+    "response_summary": "To determine the camera feeds capturing the Pacific (PAC) theater with the best clarity, we need to "
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "google",
+    "timestamp": "2025-09-22T00:54:04.959108",
+    "response_summary": "The cameras capturing the Pacific area (PAC) with the best clarity are those with the highest resolu"
+  },
+  {
+    "query": "What are the camera IDs that are capturing the pacific area with the best clarity?",
+    "model": "both",
+    "timestamp": "2025-09-22T00:44:19.379671",
+    "response_summary": "To determine which camera feeds are capturing the Pacific region with the best clarity, we'll need t"
+  },
+  {
+    "query": "Which cameras have the highest resolution?",
+    "model": "both",
+    "timestamp": "2025-09-22T00:43:03.382531",
+    "response_summary": "To determine which cameras have the highest resolution, I'll look at the RES_W (width) and RES_H (he"
+  },
+  {
+    "query": "Show latency by theater",
+    "model": "claude",
+    "timestamp": "2025-09-22T00:29:47.529760",
+    "response_summary": "To show the latency by theater, I'll group the feeds by theater and calculate the average latency fo"
+  },
+  {
+    "query": "Show resolution by region",
+    "response": "Camera feeds by theater:\n- PAC: 26 cameras\n- AFR: 21 cameras\n- ME: 17 cameras\n- EUR: 16 cameras\n- CONUS: 11 cameras\n- ARC: 9 cameras\n",
+    "timestamp": "2025-09-22T00:18:32.094022"
+  },
+  {
+    "query": "Show resolution by region",
+    "response": "Camera feeds by theater:\n- PAC: 26 cameras\n- AFR: 21 cameras\n- ME: 17 cameras\n- EUR: 16 cameras\n- CONUS: 11 cameras\n- ARC: 9 cameras\n",
+    "timestamp": "2025-09-21T23:56:00.129112"
+  },
+  {
+    "query": "What is the decoder output format?",
+    "response": "Decoder output format: NV12",
+    "timestamp": "2025-09-21T23:55:39.166321"
+  },
+  {
+    "query": "Which cameras have the highest resolution?",
+    "model": "both",
+    "timestamp": "2025-09-21T23:53:48.928945",
+    "response_summary": "To determine which cameras have the highest resolution, I'll look at the RES_W (width) and RES_H (he"
+  },
+  {
+    "query": "What is the encoder bitrate?",
+    "model": "both",
+    "timestamp": "2025-09-21T16:12:59.001945",
+    "response_summary": "The encoder bitrate is 8000 kbps (kilobits per second). This can be seen from the 'bitrate_kbps' par"
+  }
+]
